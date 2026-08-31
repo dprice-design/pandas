@@ -1,0 +1,31 @@
+order_id,customer_name,email,product,quantity,unit_price,total_price,order_date,status,city,country
+1001,Ava Thompson,ava.thompson@example.com,Laptop Pro 14,1,1299.99,1299.99,2026-08-01,Shipped,New York,USA
+1002,Liam Garcia,liam.garcia@example.com,Wireless Mouse,2,24.99,49.98,2026-08-02,Processing,Chicago,USA
+1003,Sophia Martinez,sophia.martinez@example.com,Mechanical Keyboard,1,89.50,89.50,2026-08-03,Delivered,Miami,USA
+1004,Noah Lee,noah.lee@example.com,4K Monitor,1,399.00,399.00,2026-08-04,Shipped,Seattle,USA
+1005,Emma Walker,emma.walker@example.com,USB-C Hub,3,19.75,59.25,2026-08-05,Pending,Denver,USA
+1006,Oliver Hall,oliver.hall@example.com,Noise Cancelling Headphones,1,249.99,249.99,2026-08-06,Delivered,Boston,USA
+1007,Mia Allen,mia.allen@example.com,Tablet 10-inch,2,399.99,799.98,2026-08-07,Processing,San Diego,USA
+1008,Lucas Young,lucas.young@example.com,Webcam 1080p,1,79.00,79.00,2026-08-08,Shipped,Austin,USA
+1009,Isabella King,isabella.king@example.com,Ergonomic Chair,1,249.00,249.00,2026-08-09,Delivered,Atlanta,USA
+1010,Ethan Wright,ethan.wright@example.com,Portable SSD 1TB,2,119.99,239.98,2026-08-10,Pending,Portland,USA
+1011,Charlotte Scott,charlotte.scott@example.com,Smart Speaker,1,129.99,129.99,2026-08-11,Shipped,Nashville,USA
+1012,James Green,james.green@example.com,Office Desk Lamp,4,32.50,130.00,2026-08-12,Delivered,Las Vegas,USA
+1013,Amelia Baker,amelia.baker@example.com,External Hard Drive,1,149.99,149.99,2026-08-13,Processing,Phoenix,USA
+1014,Benjamin Adams,benjamin.adams@example.com,Graphics Tablet,1,299.95,299.95,2026-08-14,Shipped,Minneapolis,USA
+1015,Harper Nelson,harper.nelson@example.com,Smartwatch,2,179.99,359.98,2026-08-15,Delivered,Raleigh,USA
+1016,Henry Carter,henry.carter@example.com,Printer,1,189.00,189.00,2026-08-16,Pending,Charlotte,USA
+1017,Evelyn Perez,evelyn.perez@example.com,Monitor Arm,3,55.00,165.00,2026-08-17,Shipped,San Francisco,USA
+1018,Alexander Roberts,alexander.roberts@example.com,Keyboard Tray,2,39.99,79.98,2026-08-18,Delivered,Orlando,USA
+1019,Abigail Flores,abigail.flores@example.com,Gaming Mouse,1,69.99,69.99,2026-08-19,Processing,Dallas,USA
+1020,Michael Hill,michael.hill@example.com,USB Wall Charger,5,12.49,62.45,2026-08-20,Shipped,Houston,USA
+1021,Emily Cooper,emily.cooper@example.com,Bluetooth Earbuds,2,59.99,119.98,2026-08-21,Delivered,Los Angeles,USA
+1022,Daniel Rivera,daniel.rivera@example.com,Standing Desk,1,799.00,799.00,2026-08-22,Pending,Columbus,USA
+1023,Scarlett Brooks,scarlett.brooks@example.com,Projector,1,599.00,599.00,2026-08-23,Shipped,San Jose,USA
+1024,Matthew Ward,matthew.ward@example.com,Wireless Charger,3,18.99,56.97,2026-08-24,Delivered,Jacksonville,USA
+1025,Grace Bennett,grace.bennett@example.com,Tablet Stand,4,22.50,90.00,2026-08-25,Processing,Indianapolis,USA
+1026,Joseph Price,joseph.price@example.com,Thunderbolt Dock,1,179.00,179.00,2026-08-26,Shipped,Columbia,USA
+1027,Nora Sanders,nora.sanders@example.com,Noise Cancelling Earbuds,2,99.99,199.98,2026-08-27,Delivered,Milwaukee,USA
+1028,David Ross,david.ross@example.com,Portable Monitor,1,289.00,289.00,2026-08-28,Pending,Memphis,USA
+1029,Lily Foster,lily.foster@example.com,Travel Backpack,3,49.95,149.85,2026-08-29,Shipped,El Paso,USA
+1030,Samuel Perry,samuel.perry@example.com,Streaming Stick,2,39.99,79.98,2026-08-30,Delivered,Denver,USA

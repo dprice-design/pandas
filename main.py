@@ -2,9 +2,9 @@ from flask import Flask, jsonify
 import pandas as pd
 app = Flask(__name__)
 
-@app.route('/orders', methods=['GET'])
+@app.route('/customers', methods=['GET'])
 def get_orders():
-    df = pd.read_csv('orders.csv')
+    df = pd.read_json("cdw_sapp_customer.json")
     return df.to_json(orient='records')
 
 
